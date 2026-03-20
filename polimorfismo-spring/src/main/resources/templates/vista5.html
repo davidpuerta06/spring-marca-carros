@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Punto 5</title>
+</head>
+<body>
+
+<h2>Carro más rápido:</h2>
+
+<p th:if="${carro != null}">
+    Modelo: <span th:text="${carro.nombreModelo}"></span><br>
+    Velocidad: <span th:text="${carro.velocidadMaxima}"></span> km/h
+</p>
+
+<p th:if="${carro == null}">
+    No hay carros disponibles
+</p>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Punto 3</title>
+</head>
+<body>
+
+<h2>Lista de carros:</h2>
+
+<ul>
+    <li th:each="c : ${carros}" th:text="${c}"></li>
+</ul>
+
+</body>
+</html>
